@@ -19,7 +19,9 @@ ALLOWED_REASONING_EFFORT_VALUES: tuple[str, ...] = (
 
 # Empty tuple means this MCP does not enable reasoning_effort for that model.
 DOCUMENTED_REASONING_EFFORTS_BY_MODEL: dict[str, tuple[str, ...]] = {
-    # GPT-6 levels verified against the model catalog in Codex CLI 0.167.0-alpha.4.
+    # GPT-6 levels verified against the model catalog in Codex CLI 0.167.0-alpha.4 / 0.174.0.
+    "gpt-6.2-astra": ("low", "medium", "high", "xhigh", "max", "ultra"),
+    "gpt-6.2-sol": ("low", "medium", "high", "xhigh", "max", "ultra"),
     "gpt-6-astra": ("low", "medium", "high", "xhigh", "max", "ultra"),
     "gpt-6.1-sol": ("low", "medium", "high", "xhigh", "max", "ultra"),
     "gpt-6.1-terra": ("low", "medium", "high", "xhigh", "max", "ultra"),
